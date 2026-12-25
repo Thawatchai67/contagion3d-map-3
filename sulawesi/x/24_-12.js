@@ -1,0 +1,1 @@
+C3D_EXTRA("24_-12",{"nm":[["SD Inpres Rajuni Bakka no. 117"],["Penangkaran Penyu"],["SD Inpres Tarupa no. 95"],["SMP Negeri Satap Tarupa no. 38"]],"b":{"3":{"p":"40ii2uwf10Q2ig7qD0"},"12":{"p":"44sWDsjn1046e160"}}});

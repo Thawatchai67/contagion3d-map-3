@@ -1,0 +1,1 @@
+C3D_EXTRA("-44_13",{"nm":[["Sleep in tents"],["رمله دوكه"],["Camel farm"],["Archaeological site of Shisr"],["Ubar"],["دوكة"],["طريق دوكه الحذف"],["رمله"]],"b":{"35":{"p":"Q0euo1owi10"},"36":{"p":"Q2gjn1mym10"},"41":{"p":"Q4ua_1oiH0"},"42":{"p":"Q6qg_1gzO2Q8c1c10"},"44":{"p":"QAWnd2iYt10QAW1gF0"},"51":{"p":"QCeli2gzf10"},"62":{"p":"QEgk-2qii20"}}});

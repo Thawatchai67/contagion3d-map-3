@@ -1,0 +1,1 @@
+C3D_EXTRA("-45_15",{"nm":[["Khawr Qu`aysin"],["Khawr al `Id"],["Al Hanakir"],["Jabaliyat Ibn al `Ad"],["خور أبو خرايق"],["خور ابن نيفة"],["خور أم قرون"]],"b":{"1":{"p":"Q0Wr3e-H0"},"7":{"p":"Q2gs2gYx20"},"15":{"p":"Q4weGor-20"},"22":{"p":"Q6woW1edm20"},"30":{"p":"Q8grj1ovn20"},"56":{"p":"QAgY-2qk40"},"61":{"p":"QCus_2Yke20"}}});

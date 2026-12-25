@@ -1,0 +1,1 @@
+C3D_EXTRA("-47_16",{"nm":[["Umm al Hadid"],["Bi'r Al Dir`ah"],["آبار بريهمية"],["Bi'r Murayziq"],["Al `Ubaylah"],["آثار محطة أرصاد العبيلة"]],"b":{"37":{"p":"Q0a-w1qy-10"},"38":{"p":"Q2uZv1msl20"},"45":{"p":"Q4m-Y2oiZ20"},"54":{"p":"Q6mgm2cxg20"},"63":{"p":"Q8kux2oZW30QA470"}}});

@@ -1,0 +1,1 @@
+C3D_EXTRA("-46_14",{"nm":[["Khawr Sabla'"],["Khawr Aba al `Ushush"],["Khawr Sabghah"],["بئر هطيلة"],["Khawr Subayghin"],["Khawr ar Ruhaywi"],["Khawr Ibn al `Abd"],["Khawr Ibn al `Udi"]],"b":{"8":{"p":"Q0cyCqO0Q2gu4kf10Q4c6qk90Q6cw1_w70Q8od1ol50QAui2ZX70QC4ki40"},"32":{"p":"QEWtp1-k80"}}});

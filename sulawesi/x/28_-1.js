@@ -1,0 +1,1 @@
+C3D_EXTRA("28_-1",{"nm":[["SDN 2 Marore"],["TK Maroe"],["SMP N 1 Marore"],["SMA N Marore"],["Puskemas Marore"],["Pos Imigrasi"],["Kantor Perbatasan RI-Filipina"],["Kantor Bea cukai"],["Polsek Marore"],["Gereja Immanuel"]],"b":{"29":{"p":"40Wrk1qmd2042w4fC044eKkE046W1w10A8bMvD0CAh3m20CCG90CEQE0EGa1p40i1IBm30"}}});
